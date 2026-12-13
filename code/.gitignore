@@ -1,0 +1,46 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Agent cache, quota counter and traces
+.cache/
+.usage.json
+traces/
+traces_*/
+
+# Chat logs and submission files
+log.txt
+log_clean.txt
+agent-trace/
+agent-trace.zip
+chat_transcript.zip
+code.zip
+submission-stage/
+claude-conversation.json
+conversations.json
+*.zip
+
+# Test runs and backups
+sample.csv
+check.csv
+sample_eval.md
+check_eval.md
+code_checks.md
+*.bak
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
